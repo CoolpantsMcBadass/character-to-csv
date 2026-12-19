@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Character To CSV
+## Notes: Adds a scan button to the character screen; your gear, level, talents, skills and professions are saved for a Mac script to turn into a CSV on the Desktop
+## Author: William Parker
+## Version: 1.0
+## SavedVariables: CHARTOCSV_DATA, CHARTOCSV_DEBUG
+
+CharacterToCSV.lua

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.williamparker.character-to-csv</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Library/Frameworks/Python.framework/Versions/3.13/bin/python3</string>
+    <string>/Users/williamparker/.character-to-csv/export.py</string>
+  </array>
+  <key>WatchPaths</key>
+  <array>
+    <string>/Applications/World of Warcraft/_forever_/WTF/Account/815898615#1/SavedVariables/CharacterToCSV.lua</string>
+  </array>
+  <key>ThrottleInterval</key>
+  <integer>5</integer>
+  <key>StandardOutPath</key>
+  <string>/Users/williamparker/.character-to-csv/export.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/williamparker/.character-to-csv/export.log</string>
+</dict>
+</plist>
